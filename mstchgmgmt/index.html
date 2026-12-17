@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MstChgMgmt의 CSV 검증, 변경 승인, 기준정보 충돌 확인, Gemini 도움말 시연입니다.">
+  <title>MstChgMgmt 시연 · HwanDevBlog</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/demo-player.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <span class="brand">HwanDevBlog</span>
+      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+    </div>
+  </header>
+
+  <main class="shell demo-page">
+    <header class="demo-intro">
+      <p class="project-name">MstChgMgmt</p>
+      <h1>기준정보 변경 승인</h1>
+      <p class="demo-summary">
+        <span>장비 대여료 변경안을 CSV 파일로 제출합니다.</span>
+        <span>승인된 요금은 기준정보에 반영되고 변경 이력에 남습니다.</span>
+      </p>
+    </header>
+
+    <div class="demo-grid">
+      <section class="demo-media" aria-labelledby="video-heading">
+        <h2 id="video-heading">시연 영상</h2>
+        <figure class="demo-placeholder" id="demo-placeholder">
+          <img src="../assets/mstchgmgmt-approval.png" width="1400" height="1238" alt="고정 제출본에 기록된 장비 대여료의 변경 전후 값과 승인 버튼을 보여주는 화면">
+          <figcaption id="demo-status">시연 영상 준비 중 · 승인 대기 화면</figcaption>
+        </figure>
+        <video controls playsinline preload="metadata" poster="../assets/mstchgmgmt-approval.png" data-demo-video="../media/mstchgmgmt.mp4" aria-label="MstChgMgmt 시연 영상" hidden></video>
+      </section>
+
+      <aside class="demo-notes" aria-labelledby="scenes-heading">
+        <h2 id="scenes-heading">시연에서 볼 장면</h2>
+        <ol class="scenes">
+          <li>
+            <strong>CSV 검증과 제출</strong>
+            <p class="scene-copy">
+              <span>오류가 있는 CSV는 제출할 수 없습니다.</span>
+              <span>수정한 파일에서 변경 전후 값을 확인합니다.</span>
+            </p>
+          </li>
+          <li>
+            <strong>변경 승인과 반영 확인</strong>
+            <p class="scene-copy">
+              <span>승인자가 제출된 변경안을 검토합니다.</span>
+              <span>장비 목록과 이력에서 승인된 요금을 확인합니다.</span>
+            </p>
+          </li>
+          <li>
+            <strong>기준정보 변경 충돌</strong>
+            <p class="scene-copy">
+              <span>다른 요청이 먼저 장비 요금을 바꿉니다.</span>
+              <span>이전 요금에 대한 요청은 승인 대기로 남습니다.</span>
+            </p>
+          </li>
+          <li>
+            <strong>Gemini 도움말</strong>
+            <p class="scene-copy">
+              <span>CSV 양식과 제출 방법을 함께 질문합니다.</span>
+              <span>앱이 검수된 도움말에서 답을 보여줍니다.</span>
+            </p>
+          </li>
+        </ol>
+        <nav class="resource-links" aria-label="프로젝트 자료">
+          <a href="https://github.com/HwanDevBlog/MstChgMgmt" target="_blank" rel="noopener" aria-label="GitHub 저장소 (새 탭에서 열림)">GitHub 저장소 <span aria-hidden="true">↗</span></a>
+          <a href="https://velog.io/@hwandevblog/mstchgmgmt-intro" target="_blank" rel="noopener" aria-label="벨로그 개발기 (새 탭에서 열림)">벨로그 개발기 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

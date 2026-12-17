@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="InvMgmt와 MstChgMgmt의 시연 영상, 개발기, 소스 코드를 확인할 수 있습니다.">
+  <title>프로젝트 시연 · HwanDevBlog</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <span class="brand">HwanDevBlog</span>
+    </div>
+  </header>
+
+  <main class="shell home">
+    <header class="home-intro">
+      <h1>프로젝트 시연</h1>
+      <p>주문과 반품으로 재고가 바뀌는 과정, CSV로 제출한 장비 요금을 승인하는 과정을 보여줍니다.</p>
+    </header>
+
+    <div class="project-grid">
+      <a class="project-card" href="invmgmt/index.html">
+        <div class="card-preview">
+          <img src="assets/invmgmt-orders.png" width="1400" height="814" alt="주문별 예약·확정·반품 상태를 보여주는 InvMgmt 주문 목록">
+        </div>
+        <div class="card-content">
+          <p class="project-name">InvMgmt</p>
+          <h2>주문과 재고 관리</h2>
+          <p class="card-description">
+            <span>같은 예약 요청을 다시 보내도 재고는 한 번만 줄어듭니다.</span>
+            <span>부분 반품 뒤에는 현재고와 재고 원장 합계를 대조합니다.</span>
+          </p>
+          <span class="card-action">시연 보기 <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+
+      <a class="project-card" href="mstchgmgmt/index.html">
+        <div class="card-preview approval-preview">
+          <img src="assets/mstchgmgmt-approval.png" width="1400" height="1238" alt="장비 대여료의 변경 전후 값을 비교하는 MstChgMgmt 승인 화면">
+        </div>
+        <div class="card-content">
+          <p class="project-name">MstChgMgmt</p>
+          <h2>기준정보 변경 승인</h2>
+          <p class="card-description">
+            <span>승인자가 CSV로 제출한 장비 요금 변경안을 검토합니다.</span>
+            <span>승인된 요금은 기준정보에 반영되고 변경 이력에 남습니다.</span>
+          </p>
+          <span class="card-action">시연 보기 <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

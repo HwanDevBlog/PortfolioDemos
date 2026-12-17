@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="InvMgmt의 예약 재시도, 부분 반품, 현재고와 원장 대사 시연입니다.">
+  <title>InvMgmt 시연 · HwanDevBlog</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/demo-player.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <span class="brand">HwanDevBlog</span>
+      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+    </div>
+  </header>
+
+  <main class="shell demo-page">
+    <header class="demo-intro">
+      <p class="project-name">InvMgmt</p>
+      <h1>주문과 재고 관리</h1>
+      <p class="demo-summary">
+        <span>주문을 예약하면 재고가 줄고, 반품하면 반품한 수량만큼 돌아옵니다.</span>
+        <span>재고가 바뀐 이유와 수량은 재고 원장에서 확인합니다.</span>
+      </p>
+    </header>
+
+    <div class="demo-grid">
+      <section class="demo-media" aria-labelledby="video-heading">
+        <h2 id="video-heading">시연 영상</h2>
+        <figure class="demo-placeholder" id="demo-placeholder">
+          <img src="../assets/invmgmt-orders.png" width="1400" height="814" alt="생성부터 예약, 확정, 취소, 반품까지 상태별 주문을 보여주는 InvMgmt 화면">
+          <figcaption id="demo-status">시연 영상 준비 중 · 주문 처리 화면</figcaption>
+        </figure>
+        <video controls playsinline preload="metadata" poster="../assets/invmgmt-orders.png" data-demo-video="../media/invmgmt.mp4" aria-label="InvMgmt 시연 영상" hidden></video>
+      </section>
+
+      <aside class="demo-notes" aria-labelledby="scenes-heading">
+        <h2 id="scenes-heading">시연에서 볼 장면</h2>
+        <ol class="scenes">
+          <li>
+            <strong>주문 등록과 재고 예약</strong>
+            <p class="scene-copy">
+              <span>재고가 10개인 상품을 3개 주문합니다.</span>
+              <span>예약하면 현재고는 7개가 됩니다.</span>
+            </p>
+          </li>
+          <li>
+            <strong>같은 예약 다시 요청</strong>
+            <p class="scene-copy">
+              <span>처음과 같은 예약 요청을 다시 보냅니다.</span>
+              <span>현재고는 7개, 차감 기록은 한 건입니다.</span>
+            </p>
+          </li>
+          <li>
+            <strong>부분 반품과 재고 대사</strong>
+            <p class="scene-copy">
+              <span>1개를 반품하면 현재고는 8개가 됩니다.</span>
+              <span>재고 원장의 증감량 합계와 대조합니다.</span>
+            </p>
+          </li>
+        </ol>
+        <nav class="resource-links" aria-label="프로젝트 자료">
+          <a href="https://github.com/HwanDevBlog/InvMgmt" target="_blank" rel="noopener" aria-label="GitHub 저장소 (새 탭에서 열림)">GitHub 저장소 <span aria-hidden="true">↗</span></a>
+          <a href="https://velog.io/@hwandevblog/invmgmt-intro" target="_blank" rel="noopener" aria-label="벨로그 개발기 (새 탭에서 열림)">벨로그 개발기 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
